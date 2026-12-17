@@ -27,7 +27,7 @@ import {
   Workflow,
 } from "lucide-react";
 
-import heroCyberworld from "./assets/hero-cyberworld.png";
+import heroCyberworld from "./assets/hero.png";
 import aboutPortrait from "./assets/about-portrait.png";
 import techConstellation from "./assets/tech-constellation.png";
 import superDriveImg from "./assets/project-super-drive.png";

@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 :root {
+  position: relative;
   --void: #05050b;
   --midnight: #080b18;
   --panel: #0b1024;
@@ -20,7 +21,6 @@
 }
 
 html {
-  position: relative;
   scroll-behavior: smooth;
   scroll-padding-top: 96px;
 }
