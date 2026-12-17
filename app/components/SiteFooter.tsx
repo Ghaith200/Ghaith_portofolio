@@ -38,7 +38,7 @@ export default function SiteFooter() {
           <a href="#contact" aria-label="Direct Message" title="Direct Message">
             <MessageCircle size={16} />
           </a>
-          <a href="mailto:hello@ghaith.dev" aria-label="Email" title="Email">
+          <a href="mailto:abdullahghiath2003@gmail.com" aria-label="Email" title="Email">
             <Mail size={16} />
           </a>
           <a href="#page-content" aria-label="Back to top" title="Back to top">

@@ -26,30 +26,32 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Abdullah Ghaith | Software Engineer & Digital Universe",
+  title: "Abdullah Ibrahim Ghaith | Flutter Developer & Software Engineer",
   description:
-    "Abdullah Ghaith is a software engineer building powerful applications, intelligent digital products, and immersive cyberworld user experiences.",
+    "Abdullah Ibrahim Ghaith is a Flutter Developer and Software Engineering graduate building cross-platform mobile applications (Android & iOS), Firebase & REST API backends, and modern web platforms.",
   keywords: [
+    "Abdullah Ibrahim Ghaith",
     "Abdullah Ghaith",
+    "Flutter Developer",
+    "Dart",
     "Software Engineer",
-    "Mobile Developer",
-    "Frontend Engineer",
-    "UI/UX Designer",
+    "Mobile Applications",
+    "Firebase",
+    "REST APIs",
     "React",
     "Next.js",
-    "Flutter",
   ],
   openGraph: {
-    title: "Abdullah Ghaith | Software Engineer",
+    title: "Abdullah Ibrahim Ghaith | Flutter Developer & Software Engineer",
     description:
-      "I engineer the future — mobile applications, web engineering, and immersive digital experiences.",
+      "Flutter Developer & Software Engineer — cross-platform mobile apps, Firebase, REST APIs, and web engineering.",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Abdullah Ghaith | Software Engineer",
+    title: "Abdullah Ibrahim Ghaith | Flutter Developer & Software Engineer",
     description:
-      "I engineer the future — mobile applications, web engineering, and immersive digital experiences.",
+      "Flutter Developer & Software Engineer — cross-platform mobile apps, Firebase, REST APIs, and web engineering.",
   },
 };
 

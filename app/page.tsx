@@ -15,11 +15,12 @@ import {
   ArrowRight,
   ArrowUpRight,
   Braces,
-  Boxes,
-  CloudCog,
   CodeXml,
+  Layers,
   Mail,
+  MapPin,
   Palette,
+  Phone,
   Send,
   Smartphone,
   Sparkles,
@@ -49,42 +50,42 @@ const expertise = [
     label: "Mobile Development",
     accent: "#00e5ff",
     icon: Smartphone,
-    items: ["Flutter", "Dart", "Android", "iOS"],
+    items: ["Flutter", "Dart", "Android SDK", "Cross-Platform (iOS & Android)", "Responsive UI", "Animations"],
   },
   {
     number: "02",
-    label: "Frontend Development",
+    label: "State & Architecture",
     accent: "#8b5cf6",
-    icon: CodeXml,
-    items: ["React", "Next.js", "TypeScript", "JavaScript", "HTML", "CSS"],
+    icon: Layers,
+    items: ["BLoC", "Cubit", "Riverpod", "Clean Architecture", "MVC", "OOP", "Design Patterns", "SOLID", "Dependency Injection"],
   },
   {
     number: "03",
-    label: "Backend & API",
+    label: "Backend, APIs & Storage",
     accent: "#38bdf8",
     icon: Braces,
-    items: ["REST APIs", "Node.js", "Firebase", "Database integrations"],
+    items: ["REST APIs", "Dio", "Firebase", "Firebase Auth", "Realtime Database", "JSON", "Hive", "Shared Preferences"],
   },
   {
     number: "04",
-    label: "UI/UX & Creative",
+    label: "Maps & Integrations",
     accent: "#ff2d95",
-    icon: Palette,
-    items: ["Figma", "UI/UX Design", "Interactive Design", "Prototyping"],
+    icon: MapPin,
+    items: ["GoRouter", "Google Maps", "Google Places", "Location Services", "Route & Distance", "Paymob", "Fawaterk", "Zoom Integration"],
   },
   {
     number: "05",
-    label: "DevOps & Engineering",
+    label: "Web & Frontend",
     accent: "#a855f7",
-    icon: CloudCog,
-    items: ["Docker", "Git", "GitHub", "Linux", "Deployment", "Sourcetree"],
+    icon: CodeXml,
+    items: ["React", "Next.js", "TypeScript", "JavaScript", "HTML", "CSS", "Tailwind CSS"],
   },
   {
     number: "06",
-    label: "Creative Technology",
+    label: "Product & UI/UX",
     accent: "#b6ff00",
-    icon: Boxes,
-    items: ["Unity", "3D environments", "Interactive experiences"],
+    icon: Palette,
+    items: ["Localization", "Dark/Light Mode", "Notifications", "Performance Optimization", "Mobile UI/UX", "Git & GitHub"],
   },
 ];
 
@@ -92,72 +93,92 @@ const projects: CyberProject[] = [
   {
     number: "ARCHIVE 01",
     title: "SUPER DRIVE",
-    category: "Ride-hailing application",
+    category: "Production Ride-Hailing App · Google Play & Apple Store",
     shortCategory: "Ride-Hailing App",
     description:
-      "A next-generation mobility platform connecting passengers and drivers through real-time dispatch, clean telemetry, and a focused mobile experience.",
-    architecture: "Flutter cross-platform client, real-time geolocation streams, and REST/Firebase sync.",
-    impact: "Seamless rider-driver matching with responsive route tracking and safety-first flows.",
+      "Production ride-hailing platform similar to Uber/inDrive, supporting complete passenger and driver workflows from pickup selection to trip completion.",
+    architecture: "Flutter, Riverpod, Google Maps & Places, Firebase, REST APIs, and Paymob in-app payments.",
+    impact: "Real-time driver tracking, route visualization, distance calculation, driver-offer bidding, wallet, and Dark/Light Mode.",
+    highlights: [
+      "Complete ride-booking lifecycle with pickup/destination selection and driver-offer workflow",
+      "Real-time driver tracking, route visualization, and distance calculation via Google Maps & Places",
+      "In-app payments via Paymob alongside Firebase Auth, Realtime updates, and notifications",
+      "User profiles, wallet, saved locations, ride history, localization, and Dark/Light Mode",
+    ],
+    statusLabel: "Production App · Google Play & Apple Store",
     image: superDriveImg,
     className: "project-card--wide project-card--cyan",
     accent: "#00e5ff",
-    tags: ["Mobile", "Mobility", "Real-Time GPS"],
+    tags: ["Flutter", "Riverpod", "Google Maps", "Firebase", "Paymob"],
   },
   {
     number: "ARCHIVE 02",
     title: "GREEN CAR",
-    category: "Transportation application",
-    shortCategory: "Mobility App",
+    category: "Car Wash Booking App · Google Play & Apple Store (SERV5)",
+    shortCategory: "Car Wash App",
     description:
-      "An accessible smart transportation and eco-mobility application crafted around clarity, low-friction booking, and reliable driver workflows.",
-    architecture: "Modular mobile architecture, adaptive routing states, and unified design tokens.",
-    impact: "Streamlined urban transit experience engineered for everyday speed and clarity.",
+      "Production mobile application for booking car wash services with dynamic service selection, saved addresses, and seamless in-app checkout.",
+    architecture: "Flutter & Dart structured with BLoC state management, GoRouter navigation, REST APIs, and Local Storage.",
+    impact: "Smooth custom animations, multi-language localization, Dark/Light Mode, and reliable booking workflows.",
+    highlights: [
+      "Complete car wash booking workflow with dynamic service selection",
+      "Address management allowing users to save and manage booking locations",
+      "Integrated in-app payment functionality for completing bookings",
+      "Custom animations, localization, Dark/Light Mode, BLoC, and GoRouter",
+    ],
+    statusLabel: "Production App · Google Play & Apple Store",
     image: greenCarImg,
     className: "project-card--lime",
     accent: "#b6ff00",
-    tags: ["Mobile", "Eco-Mobility", "UI/UX"],
+    tags: ["Flutter", "BLoC", "REST APIs", "GoRouter"],
   },
   {
     number: "ARCHIVE 03",
-    title: "AURA PLUS",
-    category: "Digital product",
-    shortCategory: "Digital Product",
-    description:
-      "An atmospheric digital product experience uniting expressive motion, spatial interface systems, and high-contrast visual identity.",
-    architecture: "React & Next.js interactive interface with GPU-accelerated motion primitives.",
-    impact: "Memorable brand presence and fluid multi-device interaction choreography.",
-    image: auraPlusImg,
-    className: "project-card--purple",
-    accent: "#a855f7",
-    tags: ["React", "Motion", "UI/UX"],
-  },
-  {
-    number: "ARCHIVE 04",
     title: "AXIVO",
-    category: "Technology brand",
-    shortCategory: "Technology Brand",
+    category: "Software Company Website · Live Web",
+    shortCategory: "Software Company",
     description:
-      "A forward-looking technology brand and digital engineering platform built to deliver dependable enterprise and consumer software systems.",
-    architecture: "Scalable web infrastructure, API integrations, and cohesive visual identity system.",
-    impact: "Unified engineering brand bridging strategic mobility partnerships and cloud software.",
+      "Official web platform for Axivo, a software engineering company delivering scalable web, mobile, and custom digital systems.",
+    architecture: "Next.js, React, TypeScript, responsive layout architecture, and modern brand UI.",
+    impact: "High-converting digital presence presenting software services, engineering capabilities, and client onboarding.",
+    liveUrl: "https://axivo.dev/",
+    statusLabel: "Live Website · axivo.dev",
     image: axivoImg,
     className: "project-card--blue",
     accent: "#3867ff",
-    tags: ["Web", "Systems", "Technology"],
+    tags: ["Next.js", "Web", "Software Company"],
+  },
+  {
+    number: "ARCHIVE 04",
+    title: "MISTRI",
+    category: "Industrial & Factory Website · Live Web",
+    shortCategory: "Industrial Factory",
+    description:
+      "Industrial engineering and heavy civil construction web platform showcasing factory operations, capabilities, and large-scale engineering projects.",
+    architecture: "Next.js, responsive grid systems, high-contrast industrial UI, and Vercel edge deployment.",
+    impact: "Clear presentation of industrial services, heavy construction expertise, and B2B project inquiries.",
+    liveUrl: "https://mistri-industerial-factory.vercel.app/",
+    statusLabel: "Live Website · Vercel",
+    image: techBuilderzImg,
+    className: "project-card--magenta",
+    accent: "#ff2d95",
+    tags: ["Next.js", "Industrial", "Web Engineering"],
   },
   {
     number: "ARCHIVE 05",
-    title: "TECH BUILDERZ",
-    category: "Software company concept",
-    shortCategory: "Software Studio",
+    title: "MY CHIEF",
+    category: "Restaurant & Dining Website · Live Web",
+    shortCategory: "Restaurant Web",
     description:
-      "A futuristic software engineering studio concept focused on transforming ambitious ideas into production-grade digital ecosystems.",
-    architecture: "Full-stack Next.js, TypeScript, containerized deployments, and modular UI kits.",
-    impact: "End-to-end product delivery blueprint from rapid prototype to resilient launch.",
-    image: techBuilderzImg,
-    className: "project-card--wide project-card--magenta",
-    accent: "#ff2d95",
-    tags: ["Software", "Architecture", "Brand"],
+      "Modern restaurant web experience crafted to highlight signature menus, culinary atmosphere, and effortless customer engagement.",
+    architecture: "Next.js, React, responsive visual storytelling, and Vercel deployment.",
+    impact: "Inviting digital storefront designed for fast browsing across mobile and desktop devices.",
+    liveUrl: "https://my-chef-restaurant.vercel.app/",
+    statusLabel: "Live Website · Vercel",
+    image: auraPlusImg,
+    className: "project-card--purple",
+    accent: "#a855f7",
+    tags: ["Next.js", "Restaurant", "UI/UX"],
   },
 ];
 
@@ -208,31 +229,31 @@ const services = [
 
 const journey = [
   {
-    code: "MILESTONE 01",
-    title: "Engineering digital foundations",
-    copy: "Developing software across frontend, mobile, API integration, and interface design.",
+    code: "JAN 2026 – PRESENT",
+    title: "Co-Founder & Flutter Developer · SUPER DRIVE",
+    copy: "Co-founded and led Flutter & Riverpod development for a ride-hailing platform, integrating Google Maps, Firebase, REST APIs, Paymob, and real-time trip tracking.",
   },
   {
-    code: "MILESTONE 02",
-    title: "Building real product experiences",
-    copy: "Creating mobility and digital-product concepts including Super Drive and Green Car.",
+    code: "APR 2025 – DEC 2025",
+    title: "Flutter Developer · Meta4Tech (Remote)",
+    copy: "Built cross-platform Flutter apps for business and educational platforms using BLoC/Cubit, Clean Architecture, REST APIs, Firebase, payment gateways, and Zoom integration.",
   },
   {
-    code: "MILESTONE 03",
-    title: "Expanding into connected systems",
-    copy: "Working across web engineering, digital brands like Axivo, UI/UX, and API-driven apps.",
+    code: "OCT 2024 – DEC 2024",
+    title: "Software Developer Intern · Serv5 (On-site)",
+    copy: "Developed Android and iOS mobile features with Flutter and Dart, contributing UI implementation, bug fixes, testing, and iterative delivery.",
   },
   {
-    code: "CURRENT MODE",
-    title: "Building the next generation",
-    copy: "Transforming ideas into practical, scalable, and visually compelling digital products.",
+    code: "SEPT 2025",
+    title: "B.Sc. Software Engineering · Mansoura University",
+    copy: "Bachelor of Computer and Information Sciences – Software Engineering, Faculty of Computers and Information Sciences, Mansoura University.",
   },
 ];
 
 const telemetryMeters = [
-  { label: "MOBILE & CROSS-PLATFORM", value: 95, color: "#00e5ff" },
-  { label: "FRONTEND & MOTION SYSTEMS", value: 96, color: "#a855f7" },
-  { label: "API & CLOUD ARCHITECTURE", value: 90, color: "#3867ff" },
+  { label: "FLUTTER, DART & STATE (BLoC / RIVERPOD)", value: 96, color: "#00e5ff" },
+  { label: "REST APIs, FIREBASE & PAYMENTS", value: 94, color: "#a855f7" },
+  { label: "WEB ENGINEERING (NEXT.JS / REACT)", value: 92, color: "#3867ff" },
 ];
 
 export default function HomePage() {
@@ -342,17 +363,17 @@ export default function HomePage() {
             </h1>
 
             <p className="cyber-hero__intro">
-              I&apos;m <strong className="text-white font-semibold">Abdullah Ghaith</strong>, a
-              software engineer passionate about building powerful applications, intelligent digital
-              products, and immersive user experiences.
+              I&apos;m <strong className="text-white font-semibold">Abdullah Ibrahim Ghaith</strong>, a
+              Flutter Developer &amp; Software Engineering graduate building cross-platform mobile
+              applications, REST API &amp; Firebase systems, and modern web platforms.
             </p>
 
             <p className="cyber-hero__specialties">
-              <span className="text-violet-400">MOBILE DEVELOPMENT</span>{" "}
+              <span className="text-violet-400">FLUTTER &amp; DART</span>{" "}
               <span className="text-slate-600">{"//"}</span>{" "}
-              <span className="text-sky-400">WEB ENGINEERING</span>{" "}
+              <span className="text-sky-400">FIREBASE &amp; REST APIs</span>{" "}
               <span className="text-slate-600">{"//"}</span>{" "}
-              <span className="text-cyan-300">DIGITAL EXPERIENCES</span>
+              <span className="text-cyan-300">WEB ENGINEERING</span>
             </p>
 
             <div className="cyber-hero__actions">
@@ -392,23 +413,23 @@ export default function HomePage() {
             <dl className="cyber-identity-hud__rows">
               <div>
                 <dt>IDENTITY:</dt>
-                <dd className="text-cyan-300">ABDULLAH GHAITH</dd>
+                <dd className="text-cyan-300">ABDULLAH IBRAHIM GHAITH</dd>
               </div>
               <div>
                 <dt>SPECIALIZATION:</dt>
-                <dd className="text-sky-300">SOFTWARE ENGINEERING</dd>
+                <dd className="text-sky-300">FLUTTER &amp; SOFTWARE ENG</dd>
               </div>
               <div>
                 <dt>CURRENT MODE:</dt>
                 <dd className="text-violet-300 inline-flex items-center gap-1.5">
-                  BUILDING
+                  CO-FOUNDER @ SUPER DRIVE
                   <span className="cyber-cursor-blink" aria-hidden="true" />
                 </dd>
               </div>
             </dl>
             <div className="cyber-identity-hud__footer">
-              <span>31.2001° N // 29.9187° E</span>
-              <span className="text-cyan-400">SECTOR 2099</span>
+              <span>MANSOURA / CAIRO, EGYPT</span>
+              <span className="text-cyan-400">REMOTE &amp; GCC HOURS</span>
             </div>
           </motion.aside>
         </div>
@@ -637,13 +658,15 @@ export default function HomePage() {
             transition={{ duration: 0.58, delay: 0.1 }}
           >
             <p>
-              I&apos;m a software engineer focused on transforming ideas into practical, scalable,
-              and visually compelling digital products.
+              Motivated <strong className="text-white font-medium">Flutter Developer</strong> and
+              Software Engineering graduate (Mansoura University, Sept 2025) with hands-on
+              experience building cross-platform mobile applications for Android and iOS from
+              concept to production deployment.
             </p>
             <p>
-              My work spans mobile applications, frontend engineering, UI/UX design, backend and API
-              integration, software architecture, and connected digital experiences built to feel
-              effortless and out of this world.
+              Experienced in implementing responsive UIs, integrating REST APIs and Firebase
+              services, managing complex state with BLoC/Cubit/Riverpod, and shipping clean
+              architecture with maps, payment gateways, localization, and modern web platforms.
             </p>
 
             {/* Animated Telemetry Capability Bars */}
@@ -673,16 +696,16 @@ export default function HomePage() {
 
             <div className="identity-meta">
               <div>
-                <span>DISCIPLINE</span>
-                <strong>PRODUCT ENGINEERING</strong>
+                <span>EDUCATION</span>
+                <strong>B.SC. SOFTWARE ENG · 2025</strong>
               </div>
               <div>
-                <span>FOCUS</span>
-                <strong>WEB + MOBILE</strong>
+                <span>AVAILABILITY</span>
+                <strong>REMOTE &amp; GCC HOURS</strong>
               </div>
               <div>
-                <span>APPROACH</span>
-                <strong>DESIGN + SYSTEMS</strong>
+                <span>LANGUAGES</span>
+                <strong>ARABIC (NATIVE) · ENGLISH</strong>
               </div>
             </div>
           </motion.div>
@@ -821,10 +844,23 @@ export default function HomePage() {
                     <h3>{project.title}</h3>
                   </div>
                   <p className="project-description">{project.description}</p>
-                  <div className="project-tags">
-                    {project.tags.map((tag) => (
-                      <span key={tag}>{tag}</span>
-                    ))}
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <div className="project-tags">
+                      {project.tags.map((tag) => (
+                        <span key={tag}>{tag}</span>
+                      ))}
+                    </div>
+                    {project.liveUrl && (
+                      <a
+                        href={project.liveUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        onClick={(e) => e.stopPropagation()}
+                        className="inline-flex items-center gap-1 border border-emerald-400/40 bg-emerald-400/10 px-2.5 py-1 font-mono text-[10px] font-semibold tracking-[0.12em] text-emerald-300 transition hover:bg-emerald-400 hover:text-[#05060f]"
+                      >
+                        LIVE SITE <ArrowUpRight size={12} />
+                      </a>
+                    )}
                   </div>
                 </div>
               </motion.article>
@@ -900,11 +936,14 @@ export default function HomePage() {
 
         <div className="page-width journey-grid relative z-10">
           <div className="journey-heading">
-            <p className="kicker">05 // DEVELOPMENT JOURNEY</p>
-            <h2 id="journey-title">THE DEVELOPMENT JOURNEY</h2>
-            <p>A continuous path from engineering foundations to complete digital products.</p>
+            <p className="kicker">05 // EXPERIENCE &amp; EDUCATION</p>
+            <h2 id="journey-title">EXPERIENCE &amp; JOURNEY</h2>
+            <p>
+              Hands-on product engineering across ride-hailing startups, remote teams, and
+              software engineering foundations.
+            </p>
             <div className="mt-6 inline-flex items-center gap-2 border border-cyan-400/30 bg-[#050814]/80 px-3.5 py-2 font-mono text-[10px] tracking-[0.15em] text-cyan-300">
-              <Sparkles size={13} /> EVOLVING SYSTEMS TIMELINE
+              <Sparkles size={13} /> MANSOURA UNIVERSITY · B.SC. 2025
             </div>
           </div>
 
@@ -972,8 +1011,11 @@ export default function HomePage() {
             </div>
 
             <div className="social-links">
-              <a href="mailto:hello@ghaith.dev" aria-label="Email Abdullah Ghaith">
+              <a href="mailto:abdullahghiath2003@gmail.com" aria-label="Email Abdullah Ghaith">
                 <Mail size={16} /> EMAIL
+              </a>
+              <a href="tel:+201018964256" aria-label="Call Abdullah Ghaith">
+                <Phone size={16} /> +20 101 896 4256
               </a>
               <a
                 href="https://github.com/ghaith200"

@@ -17,6 +17,9 @@ export interface CyberProject {
   className: string;
   accent: string;
   tags: string[];
+  liveUrl?: string;
+  statusLabel?: string;
+  highlights?: string[];
 }
 
 interface ProjectModalProps {
@@ -113,6 +116,19 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
                 <p className="text-sm sm:text-base leading-relaxed text-slate-300">
                   {project.description}
                 </p>
+                {project.highlights && project.highlights.length > 0 && (
+                  <ul className="mt-3 grid gap-1.5 sm:grid-cols-2">
+                    {project.highlights.map((item) => (
+                      <li
+                        key={item}
+                        className="flex items-start gap-2 text-xs leading-relaxed text-slate-300"
+                      >
+                        <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-cyan-400" />
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </div>
               <div className="border border-white/10 bg-[#050814]/70 p-4">
                 <div className="flex items-center gap-2 font-mono text-[10px] tracking-[0.14em] text-cyan-300 mb-2">
@@ -131,15 +147,29 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
                   <div className="flex items-center gap-2 font-mono text-[10px] tracking-[0.14em] text-lime-300 mb-2">
                     <ShieldCheck size={14} /> STATUS
                   </div>
-                  <p className="text-xs text-slate-300">Verified Portfolio Archive</p>
+                  <p className="text-xs text-slate-300">
+                    {project.statusLabel ?? "Verified Portfolio Archive"}
+                  </p>
                 </div>
-                <a
-                  href="#contact"
-                  onClick={onClose}
-                  className="mt-4 inline-flex items-center justify-between border border-cyan-400/50 bg-cyan-400/10 px-3 py-2 font-mono text-[10px] font-bold tracking-[0.12em] text-cyan-300 transition hover:bg-cyan-400 hover:text-[#05060f]"
-                >
-                  DISCUSS SIMILAR BUILD <ArrowUpRight size={14} />
-                </a>
+                <div className="mt-4 flex flex-col gap-2">
+                  {project.liveUrl && (
+                    <a
+                      href={project.liveUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center justify-between border border-emerald-400/50 bg-emerald-400/15 px-3 py-2 font-mono text-[10px] font-bold tracking-[0.12em] text-emerald-300 transition hover:bg-emerald-400 hover:text-[#05060f]"
+                    >
+                      VISIT LIVE WEBSITE <ArrowUpRight size={14} />
+                    </a>
+                  )}
+                  <a
+                    href="#contact"
+                    onClick={onClose}
+                    className="inline-flex items-center justify-between border border-cyan-400/50 bg-cyan-400/10 px-3 py-2 font-mono text-[10px] font-bold tracking-[0.12em] text-cyan-300 transition hover:bg-cyan-400 hover:text-[#05060f]"
+                  >
+                    DISCUSS SIMILAR BUILD <ArrowUpRight size={14} />
+                  </a>
+                </div>
               </div>
             </div>
           </motion.div>
